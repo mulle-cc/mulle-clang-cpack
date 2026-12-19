@@ -209,7 +209,7 @@ then
    shift
 fi
 
-VERSION="${VERSION:-23.1.7.0}"
+VERSION="${VERSION:-23.1.7.1}"
 
 case "$RC" in
    RC*)

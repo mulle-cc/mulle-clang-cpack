@@ -79,7 +79,7 @@ sudo apt-get install clang # build-essential
 On the VM Host (!) run
 
 ``` bash
-VERSION=23.1.7.0 RC= ./create-deb "bullseye"
+VERSION=23.1.7.1 RC= ./create-deb "bullseye"
 ```
 
 
@@ -88,7 +88,7 @@ VERSION=23.1.7.0 RC= ./create-deb "bullseye"
 On the VM guest run
 
 ``` bash
-VERSION=23.1.7.0 package-build
+VERSION=23.1.7.1 package-build
 ```
 
 
@@ -108,7 +108,7 @@ git clone https://github.com/mulle-cc/mulle-clang-cpack.git
 Set `VERSION` appropriately:
 
 ``` bash
-VERSION="23.1.7.0"
+VERSION="23.1.7.1"
 RC="" # e.g. -RC1
 mkdir mono
 cd mono
